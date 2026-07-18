@@ -69,7 +69,6 @@ class WrapSpawner(Spawner):
         if self.child_spawner is None:
             self.child_spawner = self.child_class(
                 user = self.user,
-                db   = self.db,
                 hub  = self.hub,
                 authenticator = self.authenticator,
                 oauth_client_id = self.oauth_client_id,
